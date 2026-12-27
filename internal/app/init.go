@@ -6,9 +6,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/thesillyghoul/template/internal/config"
-	"github.com/thesillyghoul/template/internal/database"
-	"github.com/thesillyghoul/template/internal/router"
+	"github.com/thesillyghoul/gin/internal/config"
+	"github.com/thesillyghoul/gin/internal/database"
+	"github.com/thesillyghoul/gin/internal/router"
 )
 
 type App struct {

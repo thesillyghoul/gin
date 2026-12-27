@@ -6,7 +6,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 
-	"github.com/thesillyghoul/template/internal/user"
+	"github.com/thesillyghoul/gin/internal/user"
 )
 
 type Handler struct {

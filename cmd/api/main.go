@@ -4,7 +4,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/thesillyghoul/template/internal/app"
+	"github.com/thesillyghoul/gin/internal/app"
 )
 
 func main() {

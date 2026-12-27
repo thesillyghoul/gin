@@ -1,10 +1,10 @@
 package app
 
 import (
-	"github.com/thesillyghoul/template/internal/admin"
-	"github.com/thesillyghoul/template/internal/auth"
-	"github.com/thesillyghoul/template/internal/user"
-	"github.com/thesillyghoul/template/pkg/token"
+	"github.com/thesillyghoul/gin/internal/admin"
+	"github.com/thesillyghoul/gin/internal/auth"
+	"github.com/thesillyghoul/gin/internal/user"
+	"github.com/thesillyghoul/gin/pkg/token"
 )
 
 func (a *App) RegisterRoutes() {

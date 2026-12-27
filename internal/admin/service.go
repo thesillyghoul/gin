@@ -5,8 +5,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/thesillyghoul/template/internal/user"
-	"github.com/thesillyghoul/template/pkg/hash"
+	"github.com/thesillyghoul/gin/internal/user"
+	"github.com/thesillyghoul/gin/pkg/hash"
 )
 
 var (

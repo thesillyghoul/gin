@@ -6,7 +6,7 @@ A lightweight RESTful API starter template. It capsulates basic JWT authenticati
 
 1. Clone Template
 ```bash
-gonew github.com/thesillyghoul/template <project>
+gonew github.com/thesillyghoul/gin <project>
 ```
 
 2. Install Dependencies

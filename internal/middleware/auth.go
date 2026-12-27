@@ -6,7 +6,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/thesillyghoul/template/pkg/token"
+	"github.com/thesillyghoul/gin/pkg/token"
 )
 
 func Authentication(tm *token.Manager) gin.HandlerFunc {
